@@ -1,6 +1,6 @@
 // YENA service worker: network first, so updates always show; cache is only an offline fallback.
-const CACHE = 'yena-v3';
-const CORE = ['./', 'index.html', 'swatches.jpg', 'og-image.jpg', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'yena-v4';
+const CORE = ['./', 'index.html', 'swatches.jpg', 'og-xmas.jpg', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(CORE.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));
 });
